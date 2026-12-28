@@ -1,0 +1,34 @@
+# Qt / qmake build artifacts
+build/
+Makefile*
+*.o
+*.obj
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.user
+*.user.*
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.stash
+.qmake.stash
+.qtc_clangd/
+compile_commands.json
+
+# Binaries
+ResQ
+ResQ.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+debug/
+release/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
